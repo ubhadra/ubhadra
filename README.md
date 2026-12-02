@@ -5,6 +5,11 @@
   I build LLM and agentic AI systems for high-stakes enterprise workflows, with grounded answers, guardrails, human oversight and full audit trails.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/upahar-bhaddra-141b5586"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:yoube@upaharbhadra.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
 ---
 
 ### 🧠 What I do
