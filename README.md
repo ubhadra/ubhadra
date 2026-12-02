@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Upahar Bhaddra 👋</h1>
 
 <p align="center">
-  <b>Senior Software Development Engineer at Capgemini · AI Engineer · Chicago, IL</b><br/>
+  <b>Senior Software Development Engineer at Capgemini · AI Engineer · Bengaluru, India</b><br/>
   I build LLM and agentic AI systems for high-stakes enterprise workflows, with grounded answers, guardrails, human oversight and full audit trails.
 </p>
 
