@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Upahar Bhaddra 👋</h1>
 
 <p align="center">
-  <b>AI Engineer · Senior Consultant at Capgemini · Chicago, IL</b><br/>
+  <b>Senior Software Development Engineer at Capgemini · AI Engineer · Chicago, IL</b><br/>
   I build LLM and agentic AI systems for high-stakes enterprise workflows, with grounded answers, guardrails, human oversight and full audit trails.
 </p>
 
@@ -14,7 +14,7 @@
 
 ### 🧠 What I do
 
-My background is in data science and machine learning, and my current work is applied AI engineering: taking LLMs from a prototype to a service a business can trust.
+I have 11 years of experience at Capgemini, moving from software engineering through data science and machine learning into applied AI engineering. My focus now is: taking LLMs from a prototype to a service a business can trust.
 
 - **Agentic workflows:** LangGraph state machines that plan, retrieve, answer, verify and revise, with bounded retries and safe fallbacks
 - **Grounded RAG:** cited answers, relevance thresholds, self-grading for groundedness, and a "no evidence" answer instead of a guess
