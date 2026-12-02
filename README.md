@@ -14,7 +14,7 @@
 
 ### 🧠 What I do
 
-I have 11 years of experience at Capgemini, moving from software engineering through data science and machine learning into applied AI engineering. My focus now is: taking LLMs from a prototype to a service a business can trust.
+I have 11 years of experience at Capgemini, moving from software engineering through data science and machine learning into applied AI engineering. My focus now is taking LLMs from a prototype to a service a business can trust.
 
 - **Agentic workflows:** LangGraph state machines that plan, retrieve, answer, verify and revise, with bounded retries and safe fallbacks
 - **Grounded RAG:** cited answers, relevance thresholds, self-grading for groundedness, and a "no evidence" answer instead of a guess
