@@ -14,15 +14,15 @@
 
 ### 🧠 What I do
 
-11 years at Capgemini, moving from **test automation** (automating and leading suites of 10,000+ tests for a global bank) through **data science and ML** to **Generative and agentic AI**. Today I take LLM systems from prototype to something a business can trust: grounded answers, guardrails, human approval and full audit trails.
+11 years at Capgemini, moving from **test automation** (automating and leading large regression suites) through **data science and ML** to **Generative and agentic AI**. Today I take LLM systems from prototype to something a business can trust: grounded answers, guardrails, human approval and full audit trails.
 
 ---
 
-### ⭐ Production work
+### ⭐ Featured write-up
 
-**[Agent-Driven Test Migration: Selenium/Java → Playwright/TypeScript](https://github.com/ubhadra/agentic-test-migration-case-study)** · *case study, financial-services client*
+**[Agent-Driven Test Migration: Selenium/Java → Playwright/TypeScript](https://github.com/ubhadra/agentic-test-migration-case-study)**
 
-I built and ran an LLM agent system (1 orchestrator + 18 sub-agents, ~40 Python scripts) that migrated enterprise test automation across **80 repositories**. One repository: **1,163 / 1,163 files, 0 compile errors**. A 3-layer evaluation (deterministic checks, model-as-judge, human gates) caught **77 errors** a misconfigured build was hiding and **56 hollow tests**. The write-up covers the architecture, why I chose exact lookup over RAG, what went wrong and what I'd change. No client code.
+How I designed an LLM agent system (1 orchestrator + 18 sub-agents) that migrates enterprise test automation at scale, with **zero compile errors** on the largest completed repository. It covers the architecture, a 3-layer evaluation (deterministic checks, model-as-judge, human gates) that caught hidden build errors and hollow tests, why I chose exact lookup over RAG, and what I'd change.
 
 ---
 
