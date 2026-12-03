@@ -32,6 +32,7 @@ Smaller end-to-end builds where I explore patterns for regulated industries. Eac
 
 | Project | Problem | Stack |
 |---|---|---|
+| **[Intelligent Test Selection](https://github.com/ubhadra/intelligent-test-selection)** | Run only the regression tests a code change can break: Git diff → dependency graph → impacted tests, with an LLM planner and smoke gate | pytest, Playwright, OpenAI, Streamlit, CI |
 | **[Agentic 10-K Analyst](https://github.com/ubhadra/agentic-10k-analyst)** | Cited, self-verified answers from SEC 10-K filings; refuses investment advice | LangGraph, Azure OpenAI, MLflow, 38 offline tests |
 | **[ATLAS Enterprise RAG](https://github.com/ubhadra/atlas-enterprise-rag)** | Company-knowledge assistant with per-tenant data separation and an approval queue | Amazon Bedrock, Pinecone, PostgreSQL, GitHub Actions → AWS |
 | **[CloudOps Sentinel](https://github.com/ubhadra/cloudops-sentinel)** | Incident-response copilot that searches private runbooks first and checks grounding | Self-RAG, LangGraph, FastAPI, Pinecone |
