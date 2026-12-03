@@ -14,27 +14,30 @@
 
 ### 🧠 What I do
 
-I have 11 years of experience at Capgemini, moving from software engineering through data science and machine learning into applied AI engineering. My focus now is taking LLMs from a prototype to a service a business can trust.
-
-- **Agentic workflows:** LangGraph state machines that plan, retrieve, answer, verify and revise, with bounded retries and safe fallbacks
-- **Grounded RAG:** cited answers, relevance thresholds, self-grading for groundedness, and a "no evidence" answer instead of a guess
-- **AI governance:** input and output guardrails, prompt-injection defence, PII redaction, human-in-the-loop approval queues, hash-chained audit logs
-- **Shipping to production:** FastAPI services, Docker, CI/CD with GitHub Actions, and deployments on AWS, Azure and Databricks
-- **Evaluation:** golden-set evaluation harnesses tracked in MLflow, with release gates and offline test suites
+11 years at Capgemini, moving from **test automation** (automating and leading suites of 10,000+ tests for a global bank) through **data science and ML** to **Generative and agentic AI**. Today I take LLM systems from prototype to something a business can trust: grounded answers, guardrails, human approval and full audit trails.
 
 ---
 
-### 🚀 Featured projects
+### ⭐ Production work
 
-Each project is an end-to-end MVP for a real industry workflow, built the way I'd build it for a client.
+**[Agent-Driven Test Migration: Selenium/Java → Playwright/TypeScript](https://github.com/ubhadra/agentic-test-migration-case-study)** · *case study, financial-services client*
 
-| Project | The problem | What's inside |
+I built and ran an LLM agent system (1 orchestrator + 18 sub-agents, ~40 Python scripts) that migrated enterprise test automation across **80 repositories**. One repository: **1,163 / 1,163 files, 0 compile errors**. A 3-layer evaluation (deterministic checks, model-as-judge, human gates) caught **77 errors** a misconfigured build was hiding and **56 hollow tests**. The write-up covers the architecture, why I chose exact lookup over RAG, what went wrong and what I'd change. No client code.
+
+---
+
+### 🧪 Portfolio builds
+
+Smaller end-to-end builds where I explore patterns for regulated industries. Each README says what works today and what is demo-quality.
+
+| Project | Problem | Stack |
 |---|---|---|
-| **[Agentic 10-K Analyst](https://github.com/ubhadra/Agentic_QA_MVP)**<br/><sub>Finance</sub> | Analysts need answers from SEC 10-K filings that they can verify | Live SEC EDGAR ingestion, section-aware parsing, LangGraph agent (govern → plan → retrieve → answer → verify → revise), citation validation, refusal of investment advice, PII redaction, MLflow golden-set evaluation, 38 offline tests. Deploys to Azure Container Apps and Databricks. |
-| **[ATLAS Enterprise AI](https://github.com/ubhadra/ATLAS_Enterprise_AI_MVP)**<br/><sub>Enterprise knowledge</sub> | Employees need answers from company policies without leaking sensitive data | Multi-tenant RAG on Amazon Bedrock and Pinecone, presigned direct-to-S3 uploads, guardrails against prompt injection and credential leakage, approval queue for sensitive requests, PostgreSQL, CI/CD from GitHub Actions to ECR and EC2. |
-| **[CloudOps Sentinel](https://github.com/ubhadra/Enterprise_Incident_Response_MVP)**<br/><sub>SRE / incident response</sub> | On-call engineers lose time searching runbooks during an outage | Self-RAG copilot that searches private runbooks and postmortems first, grades evidence, checks grounding, falls back to labelled web search only when needed, and keeps per-incident memory and an audit log. |
-| **[Return-Fraud Review](https://github.com/ubhadra/Retail_FDE_MVP)**<br/><sub>Retail / e-commerce</sub> | Return fraud must be caught without wrongly blocking honest customers | Multi-agent review with deterministic policy rules, explainable risk scoring, AI photo checks, human review and appeals, and a hash-chained audit log. FastAPI and Azure OpenAI. |
-| **[Cold-Chain Control Tower](https://github.com/ubhadra/Cold_Chain_FDE_MVP)**<br/><sub>Logistics / pharma</sub> | Temperature excursions need fast, documented, SOP-compliant decisions | Excursion rules engine, SOP retrieval, LangGraph assistant with a read-only text-to-SQL sandbox, human approvals and a tamper-evident audit log. Streamlit and Azure OpenAI. |
+| **[Agentic 10-K Analyst](https://github.com/ubhadra/agentic-10k-analyst)** | Cited, self-verified answers from SEC 10-K filings; refuses investment advice | LangGraph, Azure OpenAI, MLflow, 38 offline tests |
+| **[ATLAS Enterprise RAG](https://github.com/ubhadra/atlas-enterprise-rag)** | Company-knowledge assistant with per-tenant data separation and an approval queue | Amazon Bedrock, Pinecone, PostgreSQL, GitHub Actions → AWS |
+| **[CloudOps Sentinel](https://github.com/ubhadra/cloudops-sentinel)** | Incident-response copilot that searches private runbooks first and checks grounding | Self-RAG, LangGraph, FastAPI, Pinecone |
+| **[AI Governance Control Tower](https://github.com/ubhadra/ai-governance-control-tower)** | Central policy, data masking, model stage gates, tool authorisation and audit around an AI assistant | LangGraph, Streamlit, SQLite |
+| **[Return-Fraud Review](https://github.com/ubhadra/return-fraud-review)** | Return-fraud checks with explainable risk scores, human review and appeals | LangGraph, FastAPI, Azure OpenAI |
+| **[Cold-Chain Control Tower](https://github.com/ubhadra/cold-chain-control-tower)** | Temperature-excursion decisions with SOP retrieval and a read-only text-to-SQL assistant | LangGraph, Streamlit, SQLite |
 
 ---
 
