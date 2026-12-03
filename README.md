@@ -40,6 +40,15 @@ Smaller end-to-end builds where I explore patterns for regulated industries. Eac
 | **[Return-Fraud Review](https://github.com/ubhadra/return-fraud-review)** | Return-fraud checks with explainable risk scores, human review and appeals | LangGraph, FastAPI, Azure OpenAI |
 | **[Cold-Chain Control Tower](https://github.com/ubhadra/cold-chain-control-tower)** | Temperature-excursion decisions with SOP retrieval and a read-only text-to-SQL assistant | LangGraph, Streamlit, SQLite |
 
+**Earlier ML / MLOps groundwork (2024–2025)**
+
+| Project | Problem | Stack |
+|---|---|---|
+| **[Document Portal](https://github.com/ubhadra/document-portal)** | Upload documents, chat over them and compare versions | LangChain, FAISS, FastAPI, Docker, AWS ECS |
+| **[YouTube Comment Sentiment](https://github.com/ubhadra/yt-comment-sentiment-mlops)** | Comment sentiment, from baseline to tuned model with tracked experiments | scikit-learn, LightGBM, MLflow, DVC |
+| **[US Visa Approval Prediction](https://github.com/ubhadra/us-visa-approval-prediction)** | Visa outcome prediction as a modular training + serving pipeline | scikit-learn, XGBoost, FastAPI, MongoDB, Docker, AWS |
+| **[Chest CT Classification](https://github.com/ubhadra/chest-ct-classification)** | CT-scan image classifier wrapped in a reproducible MLOps pipeline | TensorFlow/Keras, DVC, MLflow, Flask, Jenkins |
+
 ---
 
 ### 🛠️ Tech stack
